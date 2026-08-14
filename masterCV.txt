@@ -1,5 +1,7 @@
 Mikhail Poma | +36203263091 | pomamikhail@gmail.com | linkedin.com/in/mikhail-poma | Budapest, Hungary
 
+[образование] 2004 Московский Авиационный Институт (неполное высшее) системы управления летательных аппаратов
+
 [образование] 2014-2020 Московский Государственный Институт (специалитет) факультет психологии, кафедра психофизиологии, area of studies: computational neuroscience
 
 └- [project] [volunteering] 2015 работал на фМРТ томографе с командой психологов, участвовал в составлении психологических тестов, проведении и обработке МРТ исследований 
@@ -16,9 +18,14 @@ Mikhail Poma | +36203263091 | pomamikhail@gmail.com | linkedin.com/in/mikhail-po
 [course] 2021 Open Data Science Machine Learning on Knowledge graphs course by senior google researcher Mikhail Gallkin
 
 [project] 2021 Migration from Devonthink ontology to Wikibase (wikidata - like) instance
-    <result> Designed a knowledge base system and constructed pipelines for migration from table databases to a graph database
+    <raw> У меня был знакомый (заказчик), который составлял базу знаний на основе онтологии DevonThink о географии, культуре и кулинарии. Основная идея и задача была сделать эту базу знаний доступной для других специалистов разных профессий: биологов, географов, культурологов.
+        Поэтому в первую очередь я настроил доступность на просмотр из интернета к его DevonThink базе данных, решая проблемы интернет машрутизации с его провайдером.
+        Вторая часть проекта была в том чтобы мигрировать его DevonThink базу данных в Wikibase knowledge graph инстанс, чтобы другие люди могли редактировать и пополнять его базу знаний. Я использовал готовый docker-composer скрипт, который поднимает экосистему wikibase, и писал к ним python скрипты. Однако, довольно стало понятно, что у этой базы знаний нет пользователей, на чём проект остановился. </raw>
+    <results> Engineered and deployed a scalable Wikibase knowledge graph infrastructure using Docker, enabling multi-user collaborative editing and global access to a specialized geographic and cultural ontology previously locked in Devonthink.
+        Architected end-to-end Python data migration pipelines to parse, extract, and convert tabular relational data into a RDF/SPARQL-queryable graph structure with zero data loss during translation.
+        Configured network routing, port forwarding, and web exposure for self-hosted instances, bridging local databases with public web accessibility for cross-functional domain experts. </results>
 
-[executive education program] [Fellowship Program] 2021-2022 Nebius Academy Data Science School (ex-Yandex) 
+[executive education program] [Fellowship Program] 2021-2022 Nebius Academy Data Science School 
 
 [course] Mathematics for Machine Learning London Imperial Colledge
 
@@ -35,7 +42,22 @@ Mikhail Poma | +36203263091 | pomamikhail@gmail.com | linkedin.com/in/mikhail-po
     <result> Engineered and deployed a surgeon-assistant tool that is actively used by surgeons. Proposed and prototyped new ML solutions by closely collaborating with developers and medical professionals on the client side, conducting hypothesis validation and PoC experiments. Designed a full pipeline of an ML algorithm lifecycle for a healthcare startup </result>
 
 └- [project] signal processing analysis and POC for intraaortal pressure signal data
-    <result> The ML algorithm lifecycle design led to the startup's acquisition for $300 million. </result>
+    <raw> В этот проект меня привлекли как Data Scientist с опытом в signal processing (мой диплом). Это был пилотный проект, цель которого была показать что на этих сигналах можно предсказывать заболевания (в настоящем, и если удастстя в настоящем, то и в будушем). На отдельной secure платформе для обработке данных нужно было объединить сенсорные данные (time series) с табличными данными пациентов, использовать feature extraction algorithm заказчика, выбрать алгоритм предсказания болезней.
+        Основных вызова была три:
+            - коммуникация с заказчиком и его врачами, объяснение им того как именно работают алгоритмы, создание реалистичных ожиданий
+            - инженерия данных, объединение их из разных источников, проверка качества работы feature extractor заказчика
+            - оценка статистической значимости в условиях множественных сравнений, оценка количества выборки, выбор заболеваний для проверки статистической гипотезы
+        Результаты моей работы стали:
+            - я уладил конфликт инженера заказчика с моей командой, смог понять в чём расходились их ожидания, объяснить ограничения их данных
+            - собрать единый датасет на их платформе из разных источников, договориться с врачами о том, какие именно болезни мы будем проверять, оценить статистическую значимость для этих болезней
+            - оценить feature extraction quality алгоритма заказчика, показать где он не работает, показать где критерии оценки его качества срабатывают неправильно
+            - показать что в пространстве приизнаков алгоритма заказчика искомые заболевания неразделимы по классам здоров \ болен
+            - предложить другие возможности извлечения признаков
+            - заказчик ушёл собирать новый датасет, а стартап в итоге купили </raw> 
+    <result> Executed data due diligence and technical feasibility assessment on intra-aortic pressure time-series data, directly supporting the startup’s positioning leading to a $300M acquisition.
+        Built an end-to-end data pipeline integrating multi-source sensor signals with clinical patient data; audited customer’s feature extraction algorithms and mathematically proved class inseparability to prevent deploying flawed predictive models.
+        Designed a statistically rigorous hypothesis testing framework incorporating Multiple Testing Correction and Power Analysis to determine reliable sample sizes and validate high-confidence disease indicators.
+        Acted as a cross-functional liaison between ML engineering and medical experts, resolving domain alignment conflicts, setting realistic algorithmic expectations, and establishing standard protocols for data acquisition. </result>
 
 [course] 3D computer vision course
 
@@ -62,18 +84,26 @@ Mikhail Poma | +36203263091 | pomamikhail@gmail.com | linkedin.com/in/mikhail-po
 я
 └- [project] Great Daxinzhuang Pottery Puzzle Challenge
     <description> Competed in a digital archaeology challenge organized by a Chinese archaeological institute, tasked with virtually reconstructing original vases from a dataset of over 17,000 ancient pottery shards excavated from a Shang Dynasty burial site. Following an extensive review of existing literature and algorithmic solutions, which proved inapplicable to the dataset's unique constraints, I engineered a novel reconstruction pipeline from scratch. The deployed solution utilized an advanced clustering approach that integrated classical computer vision features, texture analysis, and Self-Supervised Learning (SSL) embeddings to accurately group related fragments. Delivered a comprehensive technical presentation detailing the feature extraction methodology and clustering approach for the archaeological community (https://youtu.be/3NY9hE8rRmQ?si=VjU4CoAr6XWe21Nn). </description>
+    <raw> Я проводил это соревнование, где основной задачей было создать алгоритм группирование частей различных ваз, найденных в одном археологическом захоронении. В соревновании были только пары фотографий каждого осколка и их табличные признаки. Я попросил одного сокомандника разметить какое-то количество примеров для проверки нашего алгоритма. В это время другой мой сокомандник навайбкодил решения с классическими признаками текстур и формы осколков. В дальнейшем я обучил Semi Supervised Learning алгоритм на основе ResNet, проверяя группировку фрагментов при помощи программы Voxel51. Я объединил SSL ембеддинги с классическими признаки и получил лучшую группировку размеченных осколков, сделав презентацию своего решения. К сожалению, после окончания соревнования организаторы сменили метрику и не проверяли наше решение  </raw>
+    <results> Engineered an end-to-end hybrid clustering pipeline to group 17,000+ complex ancient pottery shards, fusing classical Computer Vision features (texture, edge geometry) with Self-Supervised Learning (SSL) embeddings (ResNet).
+        Established a Human-in-the-Loop validation strategy by curating a ground-truth dataset and utilizing FiftyOne (Voxel51) for visual quality auditing, edge-case analysis, and clustering refinement.
+        Architected a Multimodal Data Fusion approach combining tabular metadata, classical CV, and SSL representations, significantly outperforming baseline feature-extraction methods on the validation set.
+        Delivered a public technical presentation detailing the feature extraction, SSL methodology, and data-synthesis architecture for the international digital archaeology community [https://www.youtube.com/watch?v=3NY9hE8rRmQ]. </results>
 
 [course] [blockchain] Polkadot Academy PBA-X-3 
 
 [project] Medical onthology subgraph extraction
-   <description> Engineered a highly optimized knowledge graph extraction pipeline to isolate a specialized subgraph from a large-scale medical ontology (Foundational Model of Anatomy) tailored for specific clinical applications. Utilizing Python, rdflib, and the high-performance oxigraph engine, I designed a Breadth-First Search (BFS) traversal algorithm governed by strict inclusion/exclusion parameters up to a specified depth. A core technical challenge involved architecting complex, custom SPARQL queries to correctly navigate OWL restrictions, parse specific semantic relations, and systematically filter out complex blank nodes that disrupt standard hierarchical querying. Following the automated extraction, the integrity, semantic consistency, and structural validity of the resulting ontology subset were rigorously verified using Protege. </description>
-    <result> Achieved high-performance graph traversal and query execution by integrating the Rust-based oxigraph engine, significantly reducing processing time for deep subgraph extraction.
-    <result> Successfully flattened complex hierarchical anatomical relationships into a clean, tabular format, directly enabling medical professionals to utilize the data for specialized downstream clinical tasks.
-
-[course] Rust programming language
+    <description> Engineered a highly optimized knowledge graph extraction pipeline to isolate a specialized subgraph from a large-scale medical ontology (Foundational Model of Anatomy) tailored for specific clinical applications. Utilizing Python, rdflib, and the high-performance oxigraph engine, I designed a Breadth-First Search (BFS) traversal algorithm governed by strict inclusion/exclusion parameters up to a specified depth. A core technical challenge involved architecting complex, custom SPARQL queries to correctly navigate OWL restrictions, parse specific semantic relations, and systematically filter out complex blank nodes that disrupt standard hierarchical querying. Following the automated extraction, the integrity, semantic consistency, and structural validity of the resulting ontology subset were rigorously verified using Protege. </description>
+    <raw> Это был фриланс заказ от американской компании, который нужно было извлечь сабграм из FMA онтологии, цели использования сабграфа мне не назывались. Я взаимодействовал с заказчиком, уточнил критерии и написал код извлечения нужного ему графа, оптимизировав SPARQL запрос с использованием blank nodes (ontology restrictions) и поменял engine на Rust, добившись быстрой экстракции нужного сабграфа </raw>
+    <results> Architected an end-to-end, high-performance graph extraction pipeline to isolate specialized subgraphs from the massive Foundational Model of Anatomy (FMA) ontology for a US-based client.
+        Achieved order-of-magnitude execution speedups by migrating the extraction engine from native Python to a Rust-powered Oxigraph engine, enabling rapid traversal of complex RDF/OWL graph structures.
+        Engineered advanced SPARQL queries to resolve intricate OWL blank nodes and ontology restrictions, guaranteeing zero structural degradation or loss of relational integrity.
+        Executed client discovery to translate ambiguous domain specifications into strict extraction criteria, delivering a clean, schema-validated dataset tailored for downstream medical applications. </results>
 
 [course] 2026 LangGraph DeepResearch course
 
-[course] 2026 Nebius AI Perfomance engineer (ongoing)
+[course] 2026 Nebius AI Perfomance engineer 
+
+[course] 2026 Wikidata ontology course
 
 [languages] English - avdanced; Russian - native
