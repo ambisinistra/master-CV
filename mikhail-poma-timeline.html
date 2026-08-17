@@ -145,7 +145,7 @@
   .note p{ margin:0; font-size:14px; color:var(--text-dim); font-style:italic; line-height:1.65; }
   .note p + p{ margin-top:10px; }
 
-  .compact-list{ margin-top:2px; }
+  .compact-list{ margin-top:2px; margin-bottom:46px; }
   .compact-row{
     display:flex; gap:14px; align-items:baseline;
     padding:9px 0; border-bottom:1px solid var(--rule); font-size:14px;
@@ -193,7 +193,7 @@
     <h1 class="name">Mikhail Poma</h1>
     <div class="contact-row">
       <span>Budapest, Hungary</span>
-      <a href="tel:+36203263091">+36 20 326 3091</a>
+      <a href="tel:+36707453888">+36707453888</a>
       <a href="mailto:pomamikhail@gmail.com">pomamikhail@gmail.com</a>
       <a href="https://linkedin.com/in/mikhail-poma" target="_blank" rel="noopener">linkedin.com/in/mikhail-poma</a>
     </div>
@@ -202,53 +202,160 @@
   <section class="body-section">
     <div class="timeline">
 
-      <div class="entry">
-        <div class="entry-date mono">2004 <span class="tags"><span class="tag">education</span></span></div>
-        <h3 class="entry-title">Moscow Aviation Institute</h3>
-        <p class="entry-org">Incomplete higher education — Control Systems for Aircraft</p>
+      <div class="compact-list">
+        <div class="compact-row"><span class="cdate mono">2026</span><span class="ctitle">Wikidata Ontology course</span></div>
+        <div class="compact-row"><span class="cdate mono">2026</span><span class="ctitle">Nebius AI Performance Engineer</span><span class="corg">— ongoing</span></div>
+        <div class="compact-row"><span class="cdate mono">2026</span><span class="ctitle">LangGraph DeepResearch course</span></div>
+      </div>
+
+      <div class="entry tag-project">
+        <div class="entry-date mono">2026 <span class="tags"><span class="tag project">project</span><span class="tag">secured globe</span></span></div>
+        <h3 class="entry-title">Medical ontology subgraph extraction</h3>
+        <div class="entry-body">
+          <p>Engineered a highly optimized knowledge graph extraction pipeline to isolate a specialized subgraph from a large-scale medical ontology (Foundational Model of Anatomy) tailored for specific clinical applications. Utilizing Python, <span class="mono">rdflib</span>, and the high-performance <span class="mono">oxigraph</span> engine, designed a Breadth-First Search (BFS) traversal algorithm governed by strict inclusion/exclusion parameters up to a specified depth. A core technical challenge involved architecting complex, custom SPARQL queries to correctly navigate OWL restrictions, parse specific semantic relations, and systematically filter out complex blank nodes that disrupt standard hierarchical querying. Following the automated extraction, the integrity, semantic consistency, and structural validity of the resulting ontology subset were rigorously verified using Protégé.</p>
+        </div>
+        <ul class="results">
+          <li>Architected an end-to-end, high-performance graph extraction pipeline to isolate specialized subgraphs from the massive Foundational Model of Anatomy (FMA) ontology for a US-based client.</li>
+          <li>Achieved order-of-magnitude execution speedups by migrating the extraction engine from native Python to a Rust-powered Oxigraph engine, enabling rapid traversal of complex RDF/OWL graph structures.</li>
+          <li>Engineered advanced SPARQL queries to resolve intricate OWL blank nodes and ontology restrictions, guaranteeing zero structural degradation or loss of relational integrity.</li>
+          <li>Executed client discovery to translate ambiguous domain specifications into strict extraction criteria, delivering a clean, schema-validated dataset tailored for downstream medical applications.</li>
+        </ul>
+        <div class="note">
+          <p class="note-label">Raw (RU, original)</p>
+          <p>Это был фриланс заказ от американской компании, который нужно было извлечь сабграф из FMA онтологии, цели использования сабграфа мне не назывались. Я взаимодействовал с заказчиком, уточнил критерии и написал код извлечения нужного ему графа, оптимизировав SPARQL запрос с использованием blank nodes (ontology restrictions) и поменял engine на Rust, добившись быстрой экстракции нужного сабграфа.</p>
+        </div>
       </div>
 
       <div class="entry">
-        <div class="entry-date mono">2014 – 2020 <span class="tags"><span class="tag">education</span></span></div>
-        <h3 class="entry-title">Moscow State Institute — Specialist Degree</h3>
-        <p class="entry-org">Faculty of Psychology, Department of Psychophysiology · Area of studies: Computational Neuroscience</p>
+        <div class="entry-date mono"><span class="tags"><span class="tag">course</span><span class="tag">blockchain</span></span></div>
+        <h3 class="entry-title">Polkadot Academy — PBA-X-3</h3>
+      </div>
+
+      <div class="entry tag-work">
+        <div class="entry-date mono">2024 – 2025 <span class="tags"><span class="tag work">applied machine learning expert</span><span class="tag">sota algorithms &amp; high-performance kaggle solutions</span></span></div>
+        <h3 class="entry-title">Kaggle</h3>
+        <div class="entry-body">
+          <p>Specializing in adapting and fine-tuning state-of-the-art (SOTA) ML/DL architectures for complex Computer Vision, Signal Processing, and 3D modeling challenges. Pairing deep algorithmic expertise with rigorous validation protocols to extract maximum performance from models. Consistently proving solution reliability and top-tier global execution on Kaggle, achieving Top-2% and Top-5% ranks globally.</p>
+        </div>
 
         <div class="sub">
-          <div class="entry-date mono">2015 <span class="tags"><span class="tag project">project</span><span class="tag project">volunteering</span></span></div>
+          <h4 class="entry-title" style="font-size:16.5px;">Great Daxinzhuang Pottery Puzzle Challenge</h4>
           <div class="entry-body">
-            <p>Worked on an fMRI scanner with a team of psychologists, participated in composing psychological test batteries, and in running and processing MRI studies.</p>
+            <p>Competed in a digital archaeology challenge organized by a Chinese archaeological institute, tasked with virtually reconstructing original vases from a dataset of over 17,000 ancient pottery shards excavated from a Shang Dynasty burial site. Following an extensive review of existing literature and algorithmic solutions, which proved inapplicable to the dataset's unique constraints, engineered a novel reconstruction pipeline from scratch. The deployed solution utilized an advanced clustering approach that integrated classical computer vision features, texture analysis, and Self-Supervised Learning (SSL) embeddings to accurately group related fragments. Delivered a comprehensive technical presentation detailing the feature extraction methodology and clustering approach for the archaeological community.</p>
+          </div>
+          <ul class="results">
+            <li>Engineered an end-to-end hybrid clustering pipeline to group 17,000+ complex ancient pottery shards, fusing classical Computer Vision features (texture, edge geometry) with Self-Supervised Learning (SSL) embeddings (ResNet).</li>
+            <li>Established a Human-in-the-Loop validation strategy by curating a ground-truth dataset and utilizing FiftyOne (Voxel51) for visual quality auditing, edge-case analysis, and clustering refinement.</li>
+            <li>Architected a Multimodal Data Fusion approach combining tabular metadata, classical CV, and SSL representations, significantly outperforming baseline feature-extraction methods on the validation set.</li>
+            <li>Delivered a public technical presentation detailing the feature extraction, SSL methodology, and data-synthesis architecture for the international digital archaeology community.</li>
+          </ul>
+          <p style="font-size:13.5px;"><a href="https://www.youtube.com/watch?v=3NY9hE8rRmQ" target="_blank" rel="noopener">youtu.be/3NY9hE8rRmQ — technical presentation</a></p>
+          <div class="note">
+            <p class="note-label">Raw (RU, original)</p>
+            <p>Я проводил это соревнование, где основной задачей было создать алгоритм группирование частей различных ваз, найденных в одном археологическом захоронении. В соревновании были только пары фотографий каждого осколка и их табличные признаки. Я попросил одного сокомандника разметить какое-то количество примеров для проверки нашего алгоритма. В это время другой мой сокомандник навайбкодил решения с классическими признаками текстур и формы осколков.</p>
+            <p>В дальнейшем я обучил Semi Supervised Learning алгоритм на основе ResNet, проверяя группировку фрагментов при помощи программы Voxel51. Я объединил SSL эмбеддинги с классическими признаками и получил лучшую группировку размеченных осколков, сделав презентацию своего решения. К сожалению, после окончания соревнования организаторы сменили метрику и не проверяли наше решение.</p>
           </div>
         </div>
 
         <div class="sub">
-          <div class="entry-date mono"><span class="tags"><span class="tag project">graduation project</span></span></div>
-          <h4 class="entry-title" style="font-size:16.5px;">EEG Signal Classification for Concealed Information Detection (P300 Paradigm)</h4>
+          <h4 class="entry-title" style="font-size:16.5px;">OpenAI to Z challenge</h4>
+          <p class="entry-org">Finding pre-Columbian villages on satellite images, with validation in textual sources</p>
           <div class="entry-body">
-            <p>Engineered a machine learning pipeline to classify electroencephalographic (EEG) recordings for the detection of intentionally concealed information, leveraging the p300 cognitive evoked potential. Adapted and applied modern Brain-Computer Interface (BCI) algorithms, specifically those utilizing Riemannian geometry developed by A. Barachant, to a novel psychophysiological domain. Developed the complete data processing and evaluation workflow in Python utilizing <span class="mono">mne</span>, <span class="mono">pyriemann</span>, and <span class="mono">scikit-learn</span>. The technical pipeline involved frequency filtering (1–20 Hz), epoch extraction, and mitigating inherently low signal-to-noise ratios through targeted epoch averaging. For feature extraction and classification, covariance matrices were computed from the EEG channels, projected onto a Riemannian manifold to reduce multi-modal noise, and rigorously evaluated Minimum Distance to Mean (MDM) and Logistic Regression classifiers against a Common Spatial Patterns (CSP) baseline.</p>
+            <p>Engineered a visual assessment system utilizing multi-channel satellite imagery to estimate the probability of pre-Columbian settlements, successfully discovering the two most relevant uncharted sites during an OpenAI-sponsored Kaggle competition. The overall objective required leveraging diverse open-source data — including LiDAR, multispectral satellite imagery, and historical texts — alongside LLM models to identify hidden archaeological traces beneath the Brazilian Amazon canopy. Acting as the sole technical specialist on a cross-functional team, established the technical methodology and analytical pipeline, strategically targeting a high-risk area designated for dam construction to uncover endangered archaeological sites before their potential destruction. The implemented solution involved biological zoning to isolate flora historically utilized by pre-Columbian populations, effectively filtering out post-expansion species, plus multispectral satellite image analysis to detect potential geoglyphs, and collaboration with a domain expert to optimize a prompt for assessing settlement probability. The project culminated in a comprehensive public report detailing the discovered settlements and methodological approach.</p>
+          </div>
+          <p style="font-size:13.5px;"><a href="https://kaggle.com/competitions/openai-to-z-challenge/writeups/lost-city-of-z" target="_blank" rel="noopener">kaggle.com/competitions/openai-to-z-challenge/writeups/lost-city-of-z</a></p>
+        </div>
+
+        <div class="sub">
+          <h4 class="entry-title" style="font-size:16.5px;">Stanford RNA 3D Folding competition <span class="rank">29 / 1516 · top-2%</span> <span class="medal silver">🥈 Silver Medal</span></h4>
+          <div class="entry-body">
+            <p>Secured a Silver Medal (29th place globally) in the 2025 Stanford RNA 3D Folding Kaggle competition, focusing on the prediction of complex three-dimensional RNA structures. To tackle this highly specialized challenge, strategically partnered with a bioinformatics expert, forming a cross-functional team that perfectly balanced deep biological domain knowledge with advanced machine learning capabilities. As the primary ML engineer, was responsible for adapting, deploying, and rigorously evaluating state-of-the-art neural network architectures from leading research laboratories within the constrained Kaggle environment. Technical contributions included extensive experimentation with cutting-edge models, notably engineering a LoRA fine-tuning pipeline for an open-source implementation of AlphaFold3. Through rigorous validation, determined that architectures incorporating cross-species biological data yielded significantly superior predictive performance — a data-driven insight that allowed the team to strategically pivot away from the AlphaFold3 approach, optimizing the final ensemble to achieve a top-tier global ranking.</p>
+          </div>
+        </div>
+
+        <div class="sub">
+          <h4 class="entry-title" style="font-size:15.5px;">Medical Sound Classification Challenge <span class="rank">5 / 20 · top-25%</span></h4>
+        </div>
+
+        <div class="sub">
+          <h4 class="entry-title" style="font-size:15.5px;">Prediction of Human Gut Biotransformation Pathways competition <span class="rank">30 / 58 · top-52%</span></h4>
+        </div>
+
+        <div class="sub">
+          <h4 class="entry-title" style="font-size:16.5px;">RSNA 2024 Lumbar Spine 3D Degenerative Classification <span class="rank">103 / 1874 · top-5%</span> <span class="medal">🥉 Bronze Medal</span></h4>
+          <div class="entry-body">
+            <p>Secured a Bronze Medal (103rd place globally) in the 2024 RSNA Lumbar Spine 3D Degenerative Classification Kaggle competition by developing a computer vision solution to detect lumbar nerve impingement from MRI scans. Collaborating closely with a teammate, took charge of validating and debugging a complex multi-stage model architecture designed to process sequences of 2D slices into cohesive 3D anatomical representations. The pipeline consisted of segmentation of target vertebrae on vertical slices, algorithmic cross-referencing to match horizontal slices to detected landmarks, and precise classification of impingement zones. Once the baseline framework was fully validated, the team strategically divided research efforts to rapidly iterate and test independent hypotheses in parallel. Core technical contributions included significantly improving the public algorithm for spatial mapping between horizontal and vertical slices, alongside heavily optimizing a YOLO-based detection baseline. By successfully merging parallel modeling efforts and insights, the team engineered a highly accurate ensemble solution that resulted in a top-tier global finish.</p>
+          </div>
+        </div>
+
+        <div class="sub">
+          <h4 class="entry-title" style="font-size:15.5px;">NASA e-nose signal classification challenge <span class="rank">59 / 116 · top-50%</span></h4>
+        </div>
+
+        <div class="sub">
+          <h4 class="entry-title" style="font-size:15.5px;">BirdCLEF bird songs classification competition <span class="rank">268 / 974 · top-28%</span></h4>
+        </div>
+      </div>
+
+      <div class="compact-list">
+        <div class="compact-row"><span class="cdate mono">course</span><span class="ctitle">Computer Vision Engineering course</span><span class="corg">— CV engineering &amp; deployment best practices</span></div>
+        <div class="compact-row"><span class="cdate mono">course</span><span class="ctitle">3D Computer Vision course</span></div>
+      </div>
+
+      <div class="entry tag-work">
+        <div class="entry-date mono">2022 – 2023 <span class="tags"><span class="tag work">work</span><span class="tag">data scientist</span></span></div>
+        <h3 class="entry-title">Sogo Services</h3>
+
+        <div class="sub">
+          <h4 class="entry-title" style="font-size:16.5px;">Signal processing analysis and PoC for intra-aortic pressure signal data</h4>
+          <ul class="results">
+            <li>Executed data due diligence and technical feasibility assessment on intra-aortic pressure time-series data, directly supporting the startup's positioning leading to a $300M acquisition.</li>
+            <li>Built an end-to-end data pipeline integrating multi-source sensor signals with clinical patient data; audited the customer's feature extraction algorithms and mathematically proved class inseparability to prevent deploying flawed predictive models.</li>
+            <li>Designed a statistically rigorous hypothesis testing framework incorporating multiple testing correction and power analysis to determine reliable sample sizes and validate high-confidence disease indicators.</li>
+            <li>Acted as a cross-functional liaison between ML engineering and medical experts, resolving domain alignment conflicts, setting realistic algorithmic expectations, and establishing standard protocols for data acquisition.</li>
+          </ul>
+          <div class="note">
+            <p class="note-label">Raw (RU, original)</p>
+            <p>В этот проект меня привлекли как Data Scientist с опытом в signal processing (мой диплом). Это был пилотный проект, цель которого была показать что на этих сигналах можно предсказывать заболевания (в настоящем, и если удастся, то и в будущем). На отдельной secure платформе для обработки данных нужно было объединить сенсорные данные (time series) с табличными данными пациентов, использовать feature extraction algorithm заказчика, выбрать алгоритм предсказания болезней.</p>
+            <p>Основных вызова была три: коммуникация с заказчиком и его врачами, объяснение им того как именно работают алгоритмы, создание реалистичных ожиданий; инженерия данных, объединение их из разных источников, проверка качества работы feature extractor заказчика; оценка статистической значимости в условиях множественных сравнений, оценка количества выборки, выбор заболеваний для проверки статистической гипотезы.</p>
+            <p>Результаты моей работы стали: я уладил конфликт инженера заказчика с моей командой, смог понять в чём расходились их ожидания, объяснить ограничения их данных; собрать единый датасет на их платформе из разных источников, договориться с врачами о том, какие именно болезни мы будем проверять, оценить статистическую значимость для этих болезней; оценить feature extraction quality алгоритма заказчика, показать где он не работает и где критерии оценки его качества срабатывают неправильно; показать что в пространстве признаков алгоритма заказчика искомые заболевания неразделимы по классам здоров/болен; предложить другие возможности извлечения признаков. Заказчик ушёл собирать новый датасет, а стартап в итоге купили.</p>
+          </div>
+        </div>
+
+        <div class="sub">
+          <h4 class="entry-title" style="font-size:16.5px;">Coordinates, position and shape estimation for coronary stents</h4>
+          <div class="entry-body">
+            <p>Developed a system to determine the position and shape of a medical device on intraoperative medical images. The primary objective was to automate device detection, identify its edges, and estimate its shape and spatial orientation — tasks previously performed visually by the surgeon. As the problem resided at the intersection of 2D and 3D computer vision, initial experiments with classical computer vision techniques proved ineffective due to high visual variability, even on controlled laboratory images. To overcome this, a multi-stage machine learning pipeline was engineered: YOLOv5 for initial object detection, followed by precise segmentation of the device and its edges, plus a custom loss function to calculate the most probable spatial alignment of the object. The resulting system surpassed human-level efficiency and accuracy. It is currently deployed as a surgical assistant tool, pending extensive regulatory approval before it can be authorized to make autonomous surgical decisions.</p>
           </div>
           <ul class="results">
-            <li>Achieved a peak classification accuracy of 0.76 using Logistic Regression on the Riemannian manifold with only 3 to 4 epoch averages, significantly outperforming chance levels and classical Euclidean metric approaches.</li>
-            <li>Successfully demonstrated the viability of utilizing Riemannian classifiers for cognitive lie detection tasks, providing a noise-robust algorithmic foundation for central nervous system-based evaluation systems.</li>
+            <li>Engineered and deployed a surgeon-assistant tool that is actively used by surgeons. Proposed and prototyped new ML solutions by closely collaborating with developers and medical professionals on the client side, conducting hypothesis validation and PoC experiments.</li>
+            <li>Designed a full pipeline of an ML algorithm lifecycle for a healthcare startup.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="entry tag-work">
+        <div class="entry-date mono">2022 <span class="tags"><span class="tag work">work</span><span class="tag">data scientist</span></span></div>
+        <h3 class="entry-title">Antidotehealth</h3>
+        <p class="entry-org">Medical startup</p>
+        <div class="sub">
+          <h4 class="entry-title" style="font-size:15.5px;">Telemedicine bot search engine optimisation</h4>
+          <ul class="results">
+            <li>Migrated search engine from a rule-based system to a modern NLP stack.</li>
+            <li>Improved telemedicine search engine to mitigate 76% of error cases.</li>
           </ul>
         </div>
       </div>
 
       <div class="entry">
-        <div class="entry-date mono">2020 <span class="tags"><span class="tag">school</span></span></div>
-        <h3 class="entry-title">NeuroMatch Academy</h3>
-        <p class="entry-org">Summer school in Computational Neuroscience</p>
-      </div>
-
-      <div class="entry tag-project">
-        <div class="entry-date mono">2020 <span class="tags"><span class="tag project">project</span></span></div>
-        <h3 class="entry-title">Telegram bots development</h3>
-        <p class="entry-org">For Telegram channel administration and customs sales</p>
+        <div class="entry-date mono"><span class="tags"><span class="tag">course</span></span></div>
+        <h3 class="entry-title">Mathematics for Machine Learning</h3>
+        <p class="entry-org">Imperial College London</p>
       </div>
 
       <div class="entry">
-        <div class="entry-date mono">2021 <span class="tags"><span class="tag">course</span></span></div>
-        <h3 class="entry-title">Machine Learning on Knowledge Graphs</h3>
-        <p class="entry-org">Open Data Science — taught by Mikhail Galkin, senior researcher at Google</p>
+        <div class="entry-date mono">2021 – 2022 <span class="tags"><span class="tag">executive education program</span><span class="tag">fellowship program</span></span></div>
+        <h3 class="entry-title">Nebius Academy Data Science School</h3>
       </div>
 
       <div class="entry tag-project">
@@ -271,159 +378,52 @@
       </div>
 
       <div class="entry">
-        <div class="entry-date mono">2021 – 2022 <span class="tags"><span class="tag">executive education program</span><span class="tag">fellowship program</span></span></div>
-        <h3 class="entry-title">Nebius Academy Data Science School</h3>
-      </div>
-
-      <div class="entry">
-        <div class="entry-date mono"><span class="tags"><span class="tag">course</span></span></div>
-        <h3 class="entry-title">Mathematics for Machine Learning</h3>
-        <p class="entry-org">Imperial College London</p>
-      </div>
-
-      <div class="entry tag-work">
-        <div class="entry-date mono">2022 <span class="tags"><span class="tag work">work</span><span class="tag">data scientist</span></span></div>
-        <h3 class="entry-title">Antidotehealth</h3>
-        <p class="entry-org">Medical startup</p>
-        <div class="sub">
-          <h4 class="entry-title" style="font-size:15.5px;">Telemedicine bot search engine optimisation</h4>
-          <ul class="results">
-            <li>Migrated search engine from a rule-based system to a modern NLP stack.</li>
-            <li>Improved telemedicine search engine to mitigate 76% of error cases.</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="entry tag-work">
-        <div class="entry-date mono">2022 – 2023 <span class="tags"><span class="tag work">work</span><span class="tag">data scientist</span></span></div>
-        <h3 class="entry-title">Sogo Services</h3>
-
-        <div class="sub">
-          <h4 class="entry-title" style="font-size:16.5px;">Coordinates, position and shape estimation for coronary stents</h4>
-          <div class="entry-body">
-            <p>Developed a system to determine the position and shape of a medical device on intraoperative medical images. The primary objective was to automate device detection, identify its edges, and estimate its shape and spatial orientation — tasks previously performed visually by the surgeon. As the problem resided at the intersection of 2D and 3D computer vision, initial experiments with classical computer vision techniques proved ineffective due to high visual variability, even on controlled laboratory images. To overcome this, a multi-stage machine learning pipeline was engineered: YOLOv5 for initial object detection, followed by precise segmentation of the device and its edges, plus a custom loss function to calculate the most probable spatial alignment of the object. The resulting system surpassed human-level efficiency and accuracy. It is currently deployed as a surgical assistant tool, pending extensive regulatory approval before it can be authorized to make autonomous surgical decisions.</p>
-          </div>
-          <ul class="results">
-            <li>Engineered and deployed a surgeon-assistant tool that is actively used by surgeons. Proposed and prototyped new ML solutions by closely collaborating with developers and medical professionals on the client side, conducting hypothesis validation and PoC experiments.</li>
-            <li>Designed a full pipeline of an ML algorithm lifecycle for a healthcare startup.</li>
-          </ul>
-        </div>
-
-        <div class="sub">
-          <h4 class="entry-title" style="font-size:16.5px;">Signal processing analysis and PoC for intra-aortic pressure signal data</h4>
-          <ul class="results">
-            <li>Executed data due diligence and technical feasibility assessment on intra-aortic pressure time-series data, directly supporting the startup's positioning leading to a $300M acquisition.</li>
-            <li>Built an end-to-end data pipeline integrating multi-source sensor signals with clinical patient data; audited the customer's feature extraction algorithms and mathematically proved class inseparability to prevent deploying flawed predictive models.</li>
-            <li>Designed a statistically rigorous hypothesis testing framework incorporating multiple testing correction and power analysis to determine reliable sample sizes and validate high-confidence disease indicators.</li>
-            <li>Acted as a cross-functional liaison between ML engineering and medical experts, resolving domain alignment conflicts, setting realistic algorithmic expectations, and establishing standard protocols for data acquisition.</li>
-          </ul>
-          <div class="note">
-            <p class="note-label">Raw (RU, original)</p>
-            <p>В этот проект меня привлекли как Data Scientist с опытом в signal processing (мой диплом). Это был пилотный проект, цель которого была показать что на этих сигналах можно предсказывать заболевания (в настоящем, и если удастся, то и в будущем). На отдельной secure платформе для обработки данных нужно было объединить сенсорные данные (time series) с табличными данными пациентов, использовать feature extraction algorithm заказчика, выбрать алгоритм предсказания болезней.</p>
-            <p>Основных вызова была три: коммуникация с заказчиком и его врачами, объяснение им того как именно работают алгоритмы, создание реалистичных ожиданий; инженерия данных, объединение их из разных источников, проверка качества работы feature extractor заказчика; оценка статистической значимости в условиях множественных сравнений, оценка количества выборки, выбор заболеваний для проверки статистической гипотезы.</p>
-            <p>Результаты моей работы стали: я уладил конфликт инженера заказчика с моей командой, смог понять в чём расходились их ожидания, объяснить ограничения их данных; собрать единый датасет на их платформе из разных источников, договориться с врачами о том, какие именно болезни мы будем проверять, оценить статистическую значимость для этих болезней; оценить feature extraction quality алгоритма заказчика, показать где он не работает и где критерии оценки его качества срабатывают неправильно; показать что в пространстве признаков алгоритма заказчика искомые заболевания неразделимы по классам здоров/болен; предложить другие возможности извлечения признаков. Заказчик ушёл собирать новый датасет, а стартап в итоге купили.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="compact-list">
-        <div class="compact-row"><span class="cdate mono">course</span><span class="ctitle">3D Computer Vision course</span></div>
-        <div class="compact-row"><span class="cdate mono">course</span><span class="ctitle">Computer Vision Engineering course</span><span class="corg">— CV engineering &amp; deployment best practices</span></div>
-      </div>
-
-      <div class="entry tag-work">
-        <div class="entry-date mono">2024 – 2025 <span class="tags"><span class="tag work">applied machine learning expert</span><span class="tag">sota algorithms &amp; high-performance kaggle solutions</span></span></div>
-        <h3 class="entry-title">Kaggle</h3>
-        <div class="entry-body">
-          <p>Specializing in adapting and fine-tuning state-of-the-art (SOTA) ML/DL architectures for complex Computer Vision, Signal Processing, and 3D modeling challenges. Pairing deep algorithmic expertise with rigorous validation protocols to extract maximum performance from models. Consistently proving solution reliability and top-tier global execution on Kaggle, achieving Top-2% and Top-5% ranks globally.</p>
-        </div>
-
-        <div class="sub">
-          <h4 class="entry-title" style="font-size:15.5px;">BirdCLEF bird songs classification competition <span class="rank">268 / 974 · top-28%</span></h4>
-        </div>
-
-        <div class="sub">
-          <h4 class="entry-title" style="font-size:15.5px;">NASA e-nose signal classification challenge <span class="rank">59 / 116 · top-50%</span></h4>
-        </div>
-
-        <div class="sub">
-          <h4 class="entry-title" style="font-size:16.5px;">RSNA 2024 Lumbar Spine 3D Degenerative Classification <span class="rank">103 / 1874 · top-5%</span> <span class="medal">🥉 Bronze Medal</span></h4>
-          <div class="entry-body">
-            <p>Secured a Bronze Medal (103rd place globally) in the 2024 RSNA Lumbar Spine 3D Degenerative Classification Kaggle competition by developing a computer vision solution to detect lumbar nerve impingement from MRI scans. Collaborating closely with a teammate, took charge of validating and debugging a complex multi-stage model architecture designed to process sequences of 2D slices into cohesive 3D anatomical representations. The pipeline consisted of segmentation of target vertebrae on vertical slices, algorithmic cross-referencing to match horizontal slices to detected landmarks, and precise classification of impingement zones. Once the baseline framework was fully validated, the team strategically divided research efforts to rapidly iterate and test independent hypotheses in parallel. Core technical contributions included significantly improving the public algorithm for spatial mapping between horizontal and vertical slices, alongside heavily optimizing a YOLO-based detection baseline. By successfully merging parallel modeling efforts and insights, the team engineered a highly accurate ensemble solution that resulted in a top-tier global finish.</p>
-          </div>
-        </div>
-
-        <div class="sub">
-          <h4 class="entry-title" style="font-size:15.5px;">Prediction of Human Gut Biotransformation Pathways competition <span class="rank">30 / 58 · top-52%</span></h4>
-        </div>
-
-        <div class="sub">
-          <h4 class="entry-title" style="font-size:15.5px;">Medical Sound Classification Challenge <span class="rank">5 / 20 · top-25%</span></h4>
-        </div>
-
-        <div class="sub">
-          <h4 class="entry-title" style="font-size:16.5px;">Stanford RNA 3D Folding competition <span class="rank">29 / 1516 · top-2%</span> <span class="medal silver">🥈 Silver Medal</span></h4>
-          <div class="entry-body">
-            <p>Secured a Silver Medal (29th place globally) in the 2025 Stanford RNA 3D Folding Kaggle competition, focusing on the prediction of complex three-dimensional RNA structures. To tackle this highly specialized challenge, strategically partnered with a bioinformatics expert, forming a cross-functional team that perfectly balanced deep biological domain knowledge with advanced machine learning capabilities. As the primary ML engineer, was responsible for adapting, deploying, and rigorously evaluating state-of-the-art neural network architectures from leading research laboratories within the constrained Kaggle environment. Technical contributions included extensive experimentation with cutting-edge models, notably engineering a LoRA fine-tuning pipeline for an open-source implementation of AlphaFold3. Through rigorous validation, determined that architectures incorporating cross-species biological data yielded significantly superior predictive performance — a data-driven insight that allowed the team to strategically pivot away from the AlphaFold3 approach, optimizing the final ensemble to achieve a top-tier global ranking.</p>
-          </div>
-        </div>
-
-        <div class="sub">
-          <h4 class="entry-title" style="font-size:16.5px;">OpenAI to Z challenge</h4>
-          <p class="entry-org">Finding pre-Columbian villages on satellite images, with validation in textual sources</p>
-          <div class="entry-body">
-            <p>Engineered a visual assessment system utilizing multi-channel satellite imagery to estimate the probability of pre-Columbian settlements, successfully discovering the two most relevant uncharted sites during an OpenAI-sponsored Kaggle competition. The overall objective required leveraging diverse open-source data — including LiDAR, multispectral satellite imagery, and historical texts — alongside LLM models to identify hidden archaeological traces beneath the Brazilian Amazon canopy. Acting as the sole technical specialist on a cross-functional team, established the technical methodology and analytical pipeline, strategically targeting a high-risk area designated for dam construction to uncover endangered archaeological sites before their potential destruction. The implemented solution involved biological zoning to isolate flora historically utilized by pre-Columbian populations, effectively filtering out post-expansion species, plus multispectral satellite image analysis to detect potential geoglyphs, and collaboration with a domain expert to optimize a prompt for assessing settlement probability. The project culminated in a comprehensive public report detailing the discovered settlements and methodological approach.</p>
-          </div>
-          <p style="font-size:13.5px;"><a href="https://kaggle.com/competitions/openai-to-z-challenge/writeups/lost-city-of-z" target="_blank" rel="noopener">kaggle.com/competitions/openai-to-z-challenge/writeups/lost-city-of-z</a></p>
-        </div>
-
-        <div class="sub">
-          <h4 class="entry-title" style="font-size:16.5px;">Great Daxinzhuang Pottery Puzzle Challenge</h4>
-          <div class="entry-body">
-            <p>Competed in a digital archaeology challenge organized by a Chinese archaeological institute, tasked with virtually reconstructing original vases from a dataset of over 17,000 ancient pottery shards excavated from a Shang Dynasty burial site. Following an extensive review of existing literature and algorithmic solutions, which proved inapplicable to the dataset's unique constraints, engineered a novel reconstruction pipeline from scratch. The deployed solution utilized an advanced clustering approach that integrated classical computer vision features, texture analysis, and Self-Supervised Learning (SSL) embeddings to accurately group related fragments. Delivered a comprehensive technical presentation detailing the feature extraction methodology and clustering approach for the archaeological community.</p>
-          </div>
-          <ul class="results">
-            <li>Engineered an end-to-end hybrid clustering pipeline to group 17,000+ complex ancient pottery shards, fusing classical Computer Vision features (texture, edge geometry) with Self-Supervised Learning (SSL) embeddings (ResNet).</li>
-            <li>Established a Human-in-the-Loop validation strategy by curating a ground-truth dataset and utilizing FiftyOne (Voxel51) for visual quality auditing, edge-case analysis, and clustering refinement.</li>
-            <li>Architected a Multimodal Data Fusion approach combining tabular metadata, classical CV, and SSL representations, significantly outperforming baseline feature-extraction methods on the validation set.</li>
-            <li>Delivered a public technical presentation detailing the feature extraction, SSL methodology, and data-synthesis architecture for the international digital archaeology community.</li>
-          </ul>
-          <p style="font-size:13.5px;"><a href="https://www.youtube.com/watch?v=3NY9hE8rRmQ" target="_blank" rel="noopener">youtu.be/3NY9hE8rRmQ — technical presentation</a></p>
-          <div class="note">
-            <p class="note-label">Raw (RU, original)</p>
-            <p>Я проводил это соревнование, где основной задачей было создать алгоритм группирование частей различных ваз, найденных в одном археологическом захоронении. В соревновании были только пары фотографий каждого осколка и их табличные признаки. Я попросил одного сокомандника разметить какое-то количество примеров для проверки нашего алгоритма. В это время другой мой сокомандник навайбкодил решения с классическими признаками текстур и формы осколков.</p>
-            <p>В дальнейшем я обучил Semi Supervised Learning алгоритм на основе ResNet, проверяя группировку фрагментов при помощи программы Voxel51. Я объединил SSL эмбеддинги с классическими признаками и получил лучшую группировку размеченных осколков, сделав презентацию своего решения. К сожалению, после окончания соревнования организаторы сменили метрику и не проверяли наше решение.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="entry">
-        <div class="entry-date mono"><span class="tags"><span class="tag">course</span><span class="tag">blockchain</span></span></div>
-        <h3 class="entry-title">Polkadot Academy — PBA-X-3</h3>
+        <div class="entry-date mono">2021 <span class="tags"><span class="tag">course</span></span></div>
+        <h3 class="entry-title">Machine Learning on Knowledge Graphs</h3>
+        <p class="entry-org">Open Data Science — taught by Mikhail Galkin, senior researcher at Google</p>
       </div>
 
       <div class="entry tag-project">
-        <div class="entry-date mono">2026 <span class="tags"><span class="tag project">project</span><span class="tag">secured globe</span></span></div>
-        <h3 class="entry-title">Medical ontology subgraph extraction</h3>
-        <div class="entry-body">
-          <p>Engineered a highly optimized knowledge graph extraction pipeline to isolate a specialized subgraph from a large-scale medical ontology (Foundational Model of Anatomy) tailored for specific clinical applications. Utilizing Python, <span class="mono">rdflib</span>, and the high-performance <span class="mono">oxigraph</span> engine, designed a Breadth-First Search (BFS) traversal algorithm governed by strict inclusion/exclusion parameters up to a specified depth. A core technical challenge involved architecting complex, custom SPARQL queries to correctly navigate OWL restrictions, parse specific semantic relations, and systematically filter out complex blank nodes that disrupt standard hierarchical querying. Following the automated extraction, the integrity, semantic consistency, and structural validity of the resulting ontology subset were rigorously verified using Protégé.</p>
+        <div class="entry-date mono">2020 <span class="tags"><span class="tag project">project</span></span></div>
+        <h3 class="entry-title">Telegram bots development</h3>
+        <p class="entry-org">For Telegram channel administration and customs sales</p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date mono">2020 <span class="tags"><span class="tag">school</span></span></div>
+        <h3 class="entry-title">NeuroMatch Academy</h3>
+        <p class="entry-org">Summer school in Computational Neuroscience</p>
+      </div>
+
+      <div class="entry">
+        <div class="entry-date mono">2014 – 2020 <span class="tags"><span class="tag">education</span></span></div>
+        <h3 class="entry-title">Moscow State Institute — Specialist Degree</h3>
+        <p class="entry-org">Faculty of Psychology, Department of Psychophysiology · Area of studies: Computational Neuroscience</p>
+
+        <div class="sub">
+          <div class="entry-date mono"><span class="tags"><span class="tag project">graduation project</span></span></div>
+          <h4 class="entry-title" style="font-size:16.5px;">EEG Signal Classification for Concealed Information Detection (P300 Paradigm)</h4>
+          <div class="entry-body">
+            <p>Engineered a machine learning pipeline to classify electroencephalographic (EEG) recordings for the detection of intentionally concealed information, leveraging the p300 cognitive evoked potential. Adapted and applied modern Brain-Computer Interface (BCI) algorithms, specifically those utilizing Riemannian geometry developed by A. Barachant, to a novel psychophysiological domain. Developed the complete data processing and evaluation workflow in Python utilizing <span class="mono">mne</span>, <span class="mono">pyriemann</span>, and <span class="mono">scikit-learn</span>. The technical pipeline involved frequency filtering (1–20 Hz), epoch extraction, and mitigating inherently low signal-to-noise ratios through targeted epoch averaging. For feature extraction and classification, covariance matrices were computed from the EEG channels, projected onto a Riemannian manifold to reduce multi-modal noise, and rigorously evaluated Minimum Distance to Mean (MDM) and Logistic Regression classifiers against a Common Spatial Patterns (CSP) baseline.</p>
+          </div>
+          <ul class="results">
+            <li>Achieved a peak classification accuracy of 0.76 using Logistic Regression on the Riemannian manifold with only 3 to 4 epoch averages, significantly outperforming chance levels and classical Euclidean metric approaches.</li>
+            <li>Successfully demonstrated the viability of utilizing Riemannian classifiers for cognitive lie detection tasks, providing a noise-robust algorithmic foundation for central nervous system-based evaluation systems.</li>
+          </ul>
         </div>
-        <ul class="results">
-          <li>Architected an end-to-end, high-performance graph extraction pipeline to isolate specialized subgraphs from the massive Foundational Model of Anatomy (FMA) ontology for a US-based client.</li>
-          <li>Achieved order-of-magnitude execution speedups by migrating the extraction engine from native Python to a Rust-powered Oxigraph engine, enabling rapid traversal of complex RDF/OWL graph structures.</li>
-          <li>Engineered advanced SPARQL queries to resolve intricate OWL blank nodes and ontology restrictions, guaranteeing zero structural degradation or loss of relational integrity.</li>
-          <li>Executed client discovery to translate ambiguous domain specifications into strict extraction criteria, delivering a clean, schema-validated dataset tailored for downstream medical applications.</li>
-        </ul>
-        <div class="note">
-          <p class="note-label">Raw (RU, original)</p>
-          <p>Это был фриланс заказ от американской компании, который нужно было извлечь сабграф из FMA онтологии, цели использования сабграфа мне не назывались. Я взаимодействовал с заказчиком, уточнил критерии и написал код извлечения нужного ему графа, оптимизировав SPARQL запрос с использованием blank nodes (ontology restrictions) и поменял engine на Rust, добившись быстрой экстракции нужного сабграфа.</p>
+
+        <div class="sub">
+          <div class="entry-date mono">2015 <span class="tags"><span class="tag project">project</span><span class="tag project">volunteering</span></span></div>
+          <div class="entry-body">
+            <p>Worked on an fMRI scanner with a team of psychologists, participated in composing psychological test batteries, and in running and processing MRI studies.</p>
+          </div>
         </div>
       </div>
 
-      <div class="compact-list">
-        <div class="compact-row"><span class="cdate mono">2026</span><span class="ctitle">LangGraph DeepResearch course</span></div>
-        <div class="compact-row"><span class="cdate mono">2026</span><span class="ctitle">Nebius AI Performance Engineer</span><span class="corg">— ongoing</span></div>
-        <div class="compact-row"><span class="cdate mono">2026</span><span class="ctitle">Wikidata Ontology course</span></div>
+      <div class="entry">
+        <div class="entry-date mono">2004 <span class="tags"><span class="tag">education</span></span></div>
+        <h3 class="entry-title">Moscow Aviation Institute</h3>
+        <p class="entry-org">Incomplete higher education — Control Systems for Aircraft</p>
       </div>
 
     </div>
@@ -431,7 +431,7 @@
 
   <footer>
     <div class="langs">
-      <b>English</b> — advanced &nbsp;·&nbsp; <b>Russian</b> — native
+      <b>Russian</b> — native &nbsp;·&nbsp; <b>English</b> — advanced
     </div>
   </footer>
 
