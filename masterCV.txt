@@ -18,12 +18,12 @@ Mikhail Poma | +36203263091 | pomamikhail@gmail.com | linkedin.com/in/mikhail-po
 [course] 2021 Open Data Science Machine Learning on Knowledge graphs course by senior google researcher Mikhail Gallkin
 
 [project] 2021 Migration from Devonthink ontology to Wikibase (wikidata - like) instance
-    <raw> У меня был знакомый (заказчик), который составлял базу знаний на основе онтологии DevonThink о географии, культуре и кулинарии. Основная идея и задача была сделать эту базу знаний доступной для других специалистов разных профессий: биологов, географов, культурологов.
-        Поэтому в первую очередь я настроил доступность на просмотр из интернета к его DevonThink базе данных, решая проблемы интернет машрутизации с его провайдером.
-        Вторая часть проекта была в том чтобы мигрировать его DevonThink базу данных в Wikibase knowledge graph инстанс, чтобы другие люди могли редактировать и пополнять его базу знаний. Я использовал готовый docker-composer скрипт, который поднимает экосистему wikibase, и писал к ним python скрипты. Однако, довольно стало понятно, что у этой базы знаний нет пользователей, на чём проект остановился. </raw>
-    <results> Engineered and deployed a scalable Wikibase knowledge graph infrastructure using Docker, enabling multi-user collaborative editing and global access to a specialized geographic and cultural ontology previously locked in Devonthink.
-        Architected end-to-end Python data migration pipelines to parse, extract, and convert tabular relational data into a RDF/SPARQL-queryable graph structure with zero data loss during translation.
-        Configured network routing, port forwarding, and web exposure for self-hosted instances, bridging local databases with public web accessibility for cross-functional domain experts. </results>
+    <description> Transformed a locked geographic and cultural ontology into a web-accessible Wikibase Knowledge Graph to empower collaborative research. I established internet routing for the initial local data storage, bootstrapped a Dockerized Wikibase stack, and engineered a Python-based ETL pipeline. The custom script processed structured CSV exports and converted them into semantic triplets, populating the Wikibase repository with fully queryable entities and properties. </description>
+    <raw> Проект по трансформации закрытой персональной базы знаний в общедоступный граф знаний. Поднял доступ к серверам из интернета, развернул Docker-окружение Wikibase и написал Python-скрипт, который конвертировал CSV-выгрузки в триплеты для наполнения новой базы знаний. </raw>
+    <results> Successfully migrated a siloed Devonthink database into an open Wikibase Knowledge Graph designed for collaborative editing.
+        Configured network exposure, routing, and port forwarding to enable public web access to legacy data stores.
+        Deployed and orchestrated a self-hosted Wikibase ecosystem using Docker Compose.
+        Developed automated Python ETL pipelines to transform tabular CSV exports into structured Wikibase triplets. </results>
 
 [executive education program] [Fellowship Program] 2021-2022 Nebius Academy Data Science School 
 
@@ -63,25 +63,26 @@ Mikhail Poma | +36203263091 | pomamikhail@gmail.com | linkedin.com/in/mikhail-po
 
 [course] Computer vision engineering course, learn CV engineering and deployment best practices
 
-[independent researcher] [data scientist] 2024 - 2025 Kaggle competitor
+[Applied Machine Learning Expert] [SOTA Algorithms & High-Performance Kaggle Solutions] 2024 - 2025 Kaggle
+<description> Specializing in adapting and fine-tuning state-of-the-art (SOTA) ML/DL architectures for complex Computer Vision, Signal Processing, and 3D modeling challenges. I pair deep algorithmic expertise with rigorous validation protocols to extract maximum performance from models. Consistently prove solution reliability and top-tier global execution on Kaggle (achieving Top-2% and Top-5% ranks globally). </description>
 
-└- [project] BirdCLEF bird songs classification competition
+└- [project] BirdCLEF bird songs classification competition [268 place of 974] top-28%
 
-└- [project] NASA e-nose signal classification challenge
+└- [project] NASA e-nose signal classification challenge [59 place of 116] top-50%
 
-└- [project] RSNA 2024 Lumbar Spine 3D Degenerative Classification competition
+└- [project] RSNA 2024 Lumbar Spine 3D Degenerative Classification competition [103 place of 1874] top-5%
     <description> Secured a Bronze Medal (103rd place globally) in the 2024 RSNA Lumbar Spine 3D Degenerative Classification Kaggle competition by developing a computer vision solution to detect lumbar nerve impingement from MRI scans. Collaborating closely with a teammate, I took charge of validating and debugging a complex multi-stage model architecture designed to process sequences of 2D slices into cohesive 3D anatomical representations. The pipeline I systematically tested and refined consisted of the segmentation of target vertebrae on vertical slices, algorithmic cross-referencing to match horizontal slices to the detected landmarks, and the precise classification of impingement zones. Once the baseline framework was fully validated, we strategically divided our research efforts to rapidly iterate and test independent hypotheses in parallel. My core technical contributions included significantly improving the public algorithm for spatial mapping between horizontal and vertical slices, alongside heavily optimizing a YOLO-based detection baseline. By successfully merging our parallel modeling efforts and insights, we engineered a highly accurate ensemble solution that resulted in our top-tier global finish. </description>
 
-└- [project] Prediction of Human Gut Biotransformation Pathways competition
+└- [project] Prediction of Human Gut Biotransformation Pathways competition [30 place of 58] top-52%
 
-└- [project] Medical Sound Classification Challenge
+└- [project] Medical Sound Classification Challenge [5 place of 20] top-25%
 
-└- [project] Stanford RNA 3D Folding competition
+└- [project] Stanford RNA 3D Folding competition [29 place of 1516] top-2%
     <description> Secured a Silver Medal (29th place globally) in the 2025 Stanford RNA 3D Folding Kaggle competition, focusing on the prediction of complex three-dimensional RNA structures. To tackle this highly specialized challenge, I strategically partnered with a bioinformatics expert, forming a cross-functional team that perfectly balanced deep biological domain knowledge with advanced machine learning capabilities. As the primary ML engineer, I was responsible for adapting, deploying, and rigorously evaluating state-of-the-art neural network architectures from leading research laboratories within the constrained Kaggle environment. My technical contributions included extensive experimentation with cutting-edge models, notably engineering a LoRA fine-tuning pipeline for an open-source implementation of AlphaFold3. Through rigorous validation, I determined that architectures incorporating cross-species biological data yielded significantly superior predictive performance. This data-driven insight allowed us to strategically pivot away from the AlphaFold3 approach, optimizing our final ensemble to achieve a top-tier global ranking. </description>
 
 └- [project] OpenAI to Z challenge of finding precolumbian villages on satellite images with validation in textual sources 
     <description> Engineered a visual assessment system utilizing multi-channel satellite imagery to estimate the probability of pre-Columbian settlements, successfully discovering the two most relevant uncharted sites during an OpenAI-sponsored Kaggle competition. The overall objective required leveraging diverse open-source data—including LiDAR, multispectral satellite imagery, and historical texts—alongside LLM models to identify hidden archaeological traces beneath the Brazilian Amazon canopy. Acting as the sole technical specialist on a cross-functional team, I established the technical methodology and analytical pipeline. We strategically targeted a high-risk area designated for dam construction to uncover endangered archaeological sites before their potential destruction. The implemented solution involved biological zoning to isolate flora historically utilized by pre-Columbian populations, effectively filtering out post-expansion species. Furthermore, I conducted multispectral satellite image analysis to detect potential geoglyphs, and collaborated closely with a domain expert to optimize a prompt for assessing settlement probability. The project culminated in a comprehensive public report detailing our discovered settlements and methodological approach (https://kaggle.com/competitions/openai-to-z-challenge/writeups/lost-city-of-z). </description>
-я
+
 └- [project] Great Daxinzhuang Pottery Puzzle Challenge
     <description> Competed in a digital archaeology challenge organized by a Chinese archaeological institute, tasked with virtually reconstructing original vases from a dataset of over 17,000 ancient pottery shards excavated from a Shang Dynasty burial site. Following an extensive review of existing literature and algorithmic solutions, which proved inapplicable to the dataset's unique constraints, I engineered a novel reconstruction pipeline from scratch. The deployed solution utilized an advanced clustering approach that integrated classical computer vision features, texture analysis, and Self-Supervised Learning (SSL) embeddings to accurately group related fragments. Delivered a comprehensive technical presentation detailing the feature extraction methodology and clustering approach for the archaeological community (https://youtu.be/3NY9hE8rRmQ?si=VjU4CoAr6XWe21Nn). </description>
     <raw> Я проводил это соревнование, где основной задачей было создать алгоритм группирование частей различных ваз, найденных в одном археологическом захоронении. В соревновании были только пары фотографий каждого осколка и их табличные признаки. Я попросил одного сокомандника разметить какое-то количество примеров для проверки нашего алгоритма. В это время другой мой сокомандник навайбкодил решения с классическими признаками текстур и формы осколков. В дальнейшем я обучил Semi Supervised Learning алгоритм на основе ResNet, проверяя группировку фрагментов при помощи программы Voxel51. Я объединил SSL ембеддинги с классическими признаки и получил лучшую группировку размеченных осколков, сделав презентацию своего решения. К сожалению, после окончания соревнования организаторы сменили метрику и не проверяли наше решение  </raw>
@@ -92,7 +93,7 @@ Mikhail Poma | +36203263091 | pomamikhail@gmail.com | linkedin.com/in/mikhail-po
 
 [course] [blockchain] Polkadot Academy PBA-X-3 
 
-[project] Medical onthology subgraph extraction
+[project] Medical onthology subgraph extraction 2026 Secured Globe
     <description> Engineered a highly optimized knowledge graph extraction pipeline to isolate a specialized subgraph from a large-scale medical ontology (Foundational Model of Anatomy) tailored for specific clinical applications. Utilizing Python, rdflib, and the high-performance oxigraph engine, I designed a Breadth-First Search (BFS) traversal algorithm governed by strict inclusion/exclusion parameters up to a specified depth. A core technical challenge involved architecting complex, custom SPARQL queries to correctly navigate OWL restrictions, parse specific semantic relations, and systematically filter out complex blank nodes that disrupt standard hierarchical querying. Following the automated extraction, the integrity, semantic consistency, and structural validity of the resulting ontology subset were rigorously verified using Protege. </description>
     <raw> Это был фриланс заказ от американской компании, который нужно было извлечь сабграм из FMA онтологии, цели использования сабграфа мне не назывались. Я взаимодействовал с заказчиком, уточнил критерии и написал код извлечения нужного ему графа, оптимизировав SPARQL запрос с использованием blank nodes (ontology restrictions) и поменял engine на Rust, добившись быстрой экстракции нужного сабграфа </raw>
     <results> Architected an end-to-end, high-performance graph extraction pipeline to isolate specialized subgraphs from the massive Foundational Model of Anatomy (FMA) ontology for a US-based client.
@@ -102,7 +103,7 @@ Mikhail Poma | +36203263091 | pomamikhail@gmail.com | linkedin.com/in/mikhail-po
 
 [course] 2026 LangGraph DeepResearch course
 
-[course] 2026 Nebius AI Perfomance engineer 
+[course] 2026 Nebius AI Perfomance engineer (ongoing)
 
 [course] 2026 Wikidata ontology course
 
