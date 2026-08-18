@@ -144,8 +144,10 @@
   }
   .note p{ margin:0; font-size:14px; color:var(--text-dim); font-style:italic; line-height:1.65; }
   .note p + p{ margin-top:10px; }
+  .note ul{ margin:8px 0 0; padding-left:18px; }
+  .note ul li{ font-size:14px; color:var(--text-dim); font-style:italic; margin-bottom:5px; }
 
-  .compact-list{ margin-top:2px; margin-bottom:46px; }
+  .compact-list{ margin-top:2px; }
   .compact-row{
     display:flex; gap:14px; align-items:baseline;
     padding:9px 0; border-bottom:1px solid var(--rule); font-size:14px;
@@ -189,11 +191,11 @@
 <div class="wrap">
 
   <header class="hero">
-    <p class="eyebrow">Career trace</p>
+    <p class="eyebrow">Career trace — reverse chronological</p>
     <h1 class="name">Mikhail Poma</h1>
     <div class="contact-row">
       <span>Budapest, Hungary</span>
-      <a href="tel:+36707453888">+36707453888</a>
+      <a href="tel:+36707453888">+36 70 745 3888</a>
       <a href="mailto:pomamikhail@gmail.com">pomamikhail@gmail.com</a>
       <a href="https://linkedin.com/in/mikhail-poma" target="_blank" rel="noopener">linkedin.com/in/mikhail-poma</a>
     </div>
@@ -202,27 +204,28 @@
   <section class="body-section">
     <div class="timeline">
 
-      <div class="compact-list">
+      <div class="compact-list" style="margin-bottom:44px;">
         <div class="compact-row"><span class="cdate mono">2026</span><span class="ctitle">Wikidata Ontology course</span></div>
-        <div class="compact-row"><span class="cdate mono">2026</span><span class="ctitle">Nebius AI Performance Engineer</span><span class="corg">— ongoing</span></div>
+        <div class="compact-row"><span class="cdate mono">2026</span><span class="ctitle">Nebius AI Performance Engineer</span></div>
         <div class="compact-row"><span class="cdate mono">2026</span><span class="ctitle">LangGraph DeepResearch course</span></div>
       </div>
 
       <div class="entry tag-project">
-        <div class="entry-date mono">2026 <span class="tags"><span class="tag project">project</span><span class="tag">secured globe</span></span></div>
+        <div class="entry-date mono">2026 <span class="tags"><span class="tag project">project</span></span></div>
         <h3 class="entry-title">Medical ontology subgraph extraction</h3>
+        <p class="entry-org">Freelance — Secured Globe (US-based client)</p>
         <div class="entry-body">
-          <p>Engineered a highly optimized knowledge graph extraction pipeline to isolate a specialized subgraph from a large-scale medical ontology (Foundational Model of Anatomy) tailored for specific clinical applications. Utilizing Python, <span class="mono">rdflib</span>, and the high-performance <span class="mono">oxigraph</span> engine, designed a Breadth-First Search (BFS) traversal algorithm governed by strict inclusion/exclusion parameters up to a specified depth. A core technical challenge involved architecting complex, custom SPARQL queries to correctly navigate OWL restrictions, parse specific semantic relations, and systematically filter out complex blank nodes that disrupt standard hierarchical querying. Following the automated extraction, the integrity, semantic consistency, and structural validity of the resulting ontology subset were rigorously verified using Protégé.</p>
+          <p>Engineered a specialized knowledge extraction pipeline to isolate a target 8% subgraph from the complex Foundational Model of Anatomy (FMA) medical ontology. The primary technical challenge was maintaining full semantic integrity and logical reasoning context during graph slicing. To achieve this, authored complex SPARQL queries capable of correctly parsing blank nodes and navigating intricate OWL existential restrictions (<span class="mono">owl:someValuesFrom</span>). To address performance bottlenecks, migrated the graph traversal logic from native Python to the high-speed Rust-powered Oxigraph engine, followed by rigorous validation to ensure zero structural or semantic degradation in the extracted subset.</p>
         </div>
         <ul class="results">
-          <li>Architected an end-to-end, high-performance graph extraction pipeline to isolate specialized subgraphs from the massive Foundational Model of Anatomy (FMA) ontology for a US-based client.</li>
-          <li>Achieved order-of-magnitude execution speedups by migrating the extraction engine from native Python to a Rust-powered Oxigraph engine, enabling rapid traversal of complex RDF/OWL graph structures.</li>
-          <li>Engineered advanced SPARQL queries to resolve intricate OWL blank nodes and ontology restrictions, guaranteeing zero structural degradation or loss of relational integrity.</li>
-          <li>Executed client discovery to translate ambiguous domain specifications into strict extraction criteria, delivering a clean, schema-validated dataset tailored for downstream medical applications.</li>
+          <li>Architected a precision extraction pipeline to isolate an 8% subset of the FMA ontology while preserving its semantic and logical integrity.</li>
+          <li>Authored advanced SPARQL queries to correctly resolve complex OWL existential restrictions and navigate nested blank nodes.</li>
+          <li>Significantly accelerated RDF/OWL graph traversal by migrating the underlying processing framework to the Rust-powered Oxigraph engine.</li>
+          <li>Delivered a clean, semantically validated dataset tailored for the client's downstream production applications.</li>
         </ul>
         <div class="note">
-          <p class="note-label">Raw (RU, original)</p>
-          <p>Это был фриланс заказ от американской компании, который нужно было извлечь сабграф из FMA онтологии, цели использования сабграфа мне не назывались. Я взаимодействовал с заказчиком, уточнил критерии и написал код извлечения нужного ему графа, оптимизировав SPARQL запрос с использованием blank nodes (ontology restrictions) и поменял engine на Rust, добившись быстрой экстракции нужного сабграфа.</p>
+          <p class="note-label">Raw (original)</p>
+          <p>Freelance project for a US client (Secured Globe). Objective: extract a precise 8% subset of the FMA medical ontology for a specific domain use case without losing logical context. Wrote custom SPARQL queries handling blank nodes and existential restrictions, and switched the underlying graph engine to Rust-based Oxigraph for maximum execution speed. Delivered a clean, schema-validated subgraph ready for immediate client use.</p>
         </div>
       </div>
 
@@ -401,8 +404,7 @@
         <p class="entry-org">Faculty of Psychology, Department of Psychophysiology · Area of studies: Computational Neuroscience</p>
 
         <div class="sub">
-          <div class="entry-date mono"><span class="tags"><span class="tag project">graduation project</span></span></div>
-          <h4 class="entry-title" style="font-size:16.5px;">EEG Signal Classification for Concealed Information Detection (P300 Paradigm)</h4>
+          <h4 class="entry-title" style="font-size:16.5px;">Graduation Project: EEG Signal Classification for Concealed Information Detection (P300 Paradigm)</h4>
           <div class="entry-body">
             <p>Engineered a machine learning pipeline to classify electroencephalographic (EEG) recordings for the detection of intentionally concealed information, leveraging the p300 cognitive evoked potential. Adapted and applied modern Brain-Computer Interface (BCI) algorithms, specifically those utilizing Riemannian geometry developed by A. Barachant, to a novel psychophysiological domain. Developed the complete data processing and evaluation workflow in Python utilizing <span class="mono">mne</span>, <span class="mono">pyriemann</span>, and <span class="mono">scikit-learn</span>. The technical pipeline involved frequency filtering (1–20 Hz), epoch extraction, and mitigating inherently low signal-to-noise ratios through targeted epoch averaging. For feature extraction and classification, covariance matrices were computed from the EEG channels, projected onto a Riemannian manifold to reduce multi-modal noise, and rigorously evaluated Minimum Distance to Mean (MDM) and Logistic Regression classifiers against a Common Spatial Patterns (CSP) baseline.</p>
           </div>
@@ -431,7 +433,7 @@
 
   <footer>
     <div class="langs">
-      <b>Russian</b> — native &nbsp;·&nbsp; <b>English</b> — advanced
+      <b>English</b> — advanced &nbsp;·&nbsp; <b>Russian</b> — native
     </div>
   </footer>
 

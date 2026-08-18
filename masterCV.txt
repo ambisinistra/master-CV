@@ -94,16 +94,17 @@ Mikhail Poma | +36707453888 | pomamikhail@gmail.com | linkedin.com/in/mikhail-po
 [course] [blockchain] Polkadot Academy PBA-X-3 
 
 [project] Medical onthology subgraph extraction 2026 Secured Globe
-    <description> Engineered a highly optimized knowledge graph extraction pipeline to isolate a specialized subgraph from a large-scale medical ontology (Foundational Model of Anatomy) tailored for specific clinical applications. Utilizing Python, rdflib, and the high-performance oxigraph engine, I designed a Breadth-First Search (BFS) traversal algorithm governed by strict inclusion/exclusion parameters up to a specified depth. A core technical challenge involved architecting complex, custom SPARQL queries to correctly navigate OWL restrictions, parse specific semantic relations, and systematically filter out complex blank nodes that disrupt standard hierarchical querying. Following the automated extraction, the integrity, semantic consistency, and structural validity of the resulting ontology subset were rigorously verified using Protege. </description>
-    <raw> Это был фриланс заказ от американской компании, который нужно было извлечь сабграм из FMA онтологии, цели использования сабграфа мне не назывались. Я взаимодействовал с заказчиком, уточнил критерии и написал код извлечения нужного ему графа, оптимизировав SPARQL запрос с использованием blank nodes (ontology restrictions) и поменял engine на Rust, добившись быстрой экстракции нужного сабграфа </raw>
-    <results> Architected an end-to-end, high-performance graph extraction pipeline to isolate specialized subgraphs from the massive Foundational Model of Anatomy (FMA) ontology for a US-based client.
-        Achieved order-of-magnitude execution speedups by migrating the extraction engine from native Python to a Rust-powered Oxigraph engine, enabling rapid traversal of complex RDF/OWL graph structures.
-        Engineered advanced SPARQL queries to resolve intricate OWL blank nodes and ontology restrictions, guaranteeing zero structural degradation or loss of relational integrity.
-        Executed client discovery to translate ambiguous domain specifications into strict extraction criteria, delivering a clean, schema-validated dataset tailored for downstream medical applications. </results>
+    <description> Engineered a specialized knowledge extraction pipeline to isolate a target 8% subgraph from the complex Foundational Model of Anatomy (FMA) medical ontology. The primary technical challenge was maintaining full semantic integrity and logical reasoning context during graph slicing. To achieve this, I authored complex SPARQL queries capable of correctly parsing blank nodes and navigating intricate OWL existential restrictions (owl:someValuesFrom). To address performance bottlenecks, I migrated the graph traversal logic from native Python to the high-speed Rust-powered Oxigraph engine, followed by rigorous validation to ensure zero structural or semantic degradation in the extracted subset. </description>
+    <raw>
+Freelance project for a US client (Secured Globe). Objective: extract a precise 8% subset of the FMA medical ontology for a specific domain use case without losing logical context. Wrote custom SPARQL queries handling blank nodes and existential restrictions, and switched the underlying graph engine to Rust-based Oxigraph for maximum execution speed. Delivered a clean, schema-validated subgraph ready for immediate client use. </raw>
+    <results> Architected a precision extraction pipeline to isolate an 8% subset of the FMA ontology while preserving its semantic and logical integrity.
+        Authored advanced SPARQL queries to correctly resolve complex OWL existential restrictions and navigate nested blank nodes.
+        Significantly accelerated RDF/OWL graph traversal by migrating the underlying processing framework to the Rust-powered Oxigraph engine.
+        Delivered a clean, semantically validated dataset tailored for the client's downstream production applications. </results>
 
 [course] 2026 LangGraph DeepResearch course
 
-[course] 2026 Nebius AI Perfomance engineer (ongoing)
+[course] 2026 Nebius AI Perfomance engineer
 
 [course] 2026 Wikidata ontology course
 
