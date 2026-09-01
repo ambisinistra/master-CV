@@ -134,19 +134,6 @@
   .results li{ position:relative; padding-left:18px; margin-bottom:8px; font-size:14.5px; color:#c3c1b8; }
   .results li::before{ content:"—"; position:absolute; left:0; color:var(--trace-dim); }
 
-  .note{
-    margin-top:14px; padding:14px 16px; background:var(--panel);
-    border-left:2px solid var(--amber-dim); border-radius:0 4px 4px 0;
-  }
-  .note-label{
-    font-family:'IBM Plex Mono', monospace; font-size:10.5px; color:var(--amber);
-    text-transform:uppercase; letter-spacing:0.08em; margin-bottom:6px;
-  }
-  .note p{ margin:0; font-size:14px; color:var(--text-dim); font-style:italic; line-height:1.65; }
-  .note p + p{ margin-top:10px; }
-  .note ul{ margin:8px 0 0; padding-left:18px; }
-  .note ul li{ font-size:14px; color:var(--text-dim); font-style:italic; margin-bottom:5px; }
-
   .compact-list{ margin-top:2px; }
   .compact-row{
     display:flex; gap:14px; align-items:baseline;
@@ -223,10 +210,6 @@
           <li>Significantly accelerated RDF/OWL graph traversal by migrating the underlying processing framework to the Rust-powered Oxigraph engine.</li>
           <li>Delivered a clean, semantically validated dataset tailored for the client's downstream production applications.</li>
         </ul>
-        <div class="note">
-          <p class="note-label">Raw (original)</p>
-          <p>Freelance project for a US client (Secured Globe). Objective: extract a precise 8% subset of the FMA medical ontology for a specific domain use case without losing logical context. Wrote custom SPARQL queries handling blank nodes and existential restrictions, and switched the underlying graph engine to Rust-based Oxigraph for maximum execution speed. Delivered a clean, schema-validated subgraph ready for immediate client use.</p>
-        </div>
       </div>
 
       <div class="entry">
@@ -253,11 +236,6 @@
             <li>Delivered a public technical presentation detailing the feature extraction, SSL methodology, and data-synthesis architecture for the international digital archaeology community.</li>
           </ul>
           <p style="font-size:13.5px;"><a href="https://www.youtube.com/watch?v=3NY9hE8rRmQ" target="_blank" rel="noopener">youtu.be/3NY9hE8rRmQ — technical presentation</a></p>
-          <div class="note">
-            <p class="note-label">Raw (RU, original)</p>
-            <p>Я проводил это соревнование, где основной задачей было создать алгоритм группирование частей различных ваз, найденных в одном археологическом захоронении. В соревновании были только пары фотографий каждого осколка и их табличные признаки. Я попросил одного сокомандника разметить какое-то количество примеров для проверки нашего алгоритма. В это время другой мой сокомандник навайбкодил решения с классическими признаками текстур и формы осколков.</p>
-            <p>В дальнейшем я обучил Semi Supervised Learning алгоритм на основе ResNet, проверяя группировку фрагментов при помощи программы Voxel51. Я объединил SSL эмбеддинги с классическими признаками и получил лучшую группировку размеченных осколков, сделав презентацию своего решения. К сожалению, после окончания соревнования организаторы сменили метрику и не проверяли наше решение.</p>
-          </div>
         </div>
 
         <div class="sub">
@@ -317,12 +295,6 @@
             <li>Designed a statistically rigorous hypothesis testing framework incorporating multiple testing correction and power analysis to determine reliable sample sizes and validate high-confidence disease indicators.</li>
             <li>Acted as a cross-functional liaison between ML engineering and medical experts, resolving domain alignment conflicts, setting realistic algorithmic expectations, and establishing standard protocols for data acquisition.</li>
           </ul>
-          <div class="note">
-            <p class="note-label">Raw (RU, original)</p>
-            <p>В этот проект меня привлекли как Data Scientist с опытом в signal processing (мой диплом). Это был пилотный проект, цель которого была показать что на этих сигналах можно предсказывать заболевания (в настоящем, и если удастся, то и в будущем). На отдельной secure платформе для обработки данных нужно было объединить сенсорные данные (time series) с табличными данными пациентов, использовать feature extraction algorithm заказчика, выбрать алгоритм предсказания болезней.</p>
-            <p>Основных вызова была три: коммуникация с заказчиком и его врачами, объяснение им того как именно работают алгоритмы, создание реалистичных ожиданий; инженерия данных, объединение их из разных источников, проверка качества работы feature extractor заказчика; оценка статистической значимости в условиях множественных сравнений, оценка количества выборки, выбор заболеваний для проверки статистической гипотезы.</p>
-            <p>Результаты моей работы стали: я уладил конфликт инженера заказчика с моей командой, смог понять в чём расходились их ожидания, объяснить ограничения их данных; собрать единый датасет на их платформе из разных источников, договориться с врачами о том, какие именно болезни мы будем проверять, оценить статистическую значимость для этих болезней; оценить feature extraction quality алгоритма заказчика, показать где он не работает и где критерии оценки его качества срабатывают неправильно; показать что в пространстве признаков алгоритма заказчика искомые заболевания неразделимы по классам здоров/болен; предложить другие возможности извлечения признаков. Заказчик ушёл собирать новый датасет, а стартап в итоге купили.</p>
-          </div>
         </div>
 
         <div class="sub">
@@ -374,10 +346,6 @@
           <li>Deployed and orchestrated a self-hosted Wikibase ecosystem using Docker Compose.</li>
           <li>Developed automated Python ETL pipelines to transform tabular CSV exports into structured Wikibase triplets.</li>
         </ul>
-        <div class="note">
-          <p class="note-label">Raw (RU, original)</p>
-          <p>Проект по трансформации закрытой персональной базы знаний в общедоступный граф знаний. Поднял доступ к серверам из интернета, развернул Docker-окружение Wikibase и написал Python-скрипт, который конвертировал CSV-выгрузки в триплеты для наполнения новой базы знаний.</p>
-        </div>
       </div>
 
       <div class="entry">
